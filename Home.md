@@ -19,6 +19,7 @@ Demerzel is a governance framework for AI agents, providing constitutions, perso
 | [Metrics-and-Observability](Metrics-and-Observability) | Governance health metrics, conscience trends, and dashboards |
 | [Governance-Experimentation](Governance-Experimentation) | Permitted governance styles, inviolable foundations, Asimov edge cases |
 | [Streeling-University](Streeling-University) | 10 academic departments with persona-appointed research leads |
+| [MCP-A2A-Integration](MCP-A2A-Integration) | Cross-repo MCP tools, agent-to-agent communication |
 | [Consumer-Integration](Consumer-Integration) | How ix, tars, and ga adopt Demerzel governance |
 
 ## Current Status
