@@ -1,6 +1,6 @@
 # Policies
 
-Demerzel enforces 17 governance policies. Each policy includes version, constitutional basis, principles, and explicit rationale.
+Demerzel enforces 18 governance policies. Each policy includes version, constitutional basis, principles, and explicit rationale.
 
 ## Policy Catalog
 
@@ -45,6 +45,14 @@ Demerzel enforces 17 governance policies. Each policy includes version, constitu
 | **Proto-Conscience** | 1.0.0 | Discomfort signals, regret tracking, anticipatory ethics |
 | **Conscience Observability** | 1.0.0 | Trend tracking, weekly reports, growth milestones |
 | **Intuition** | 1.0.0 | Compressed experience as fast pattern recognition |
+
+### Experimentation
+
+| Policy | Version | Purpose |
+|--------|---------|---------|
+| **[Governance Experimentation](https://github.com/GuitarAlchemist/Demerzel/blob/master/policies/governance-experimentation-policy.yaml)** | 1.0.0 | Permitted governance styles, inviolable foundations, experiment protocol |
+
+See [[Governance-Experimentation]] for full details including Asimov edge case guards.
 
 ## Confidence Thresholds
 

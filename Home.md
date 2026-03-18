@@ -17,12 +17,14 @@ Demerzel is a governance framework for AI agents, providing constitutions, perso
 | [[Galactic-Protocol]] | Cross-repo communication contracts and message types |
 | [[Confidence-Thresholds]] | When to act, confirm, escalate, or stop |
 | [[Metrics-and-Observability]] | Governance health metrics, conscience trends, and dashboards |
+| [[Governance-Experimentation]] | Permitted governance styles, inviolable foundations, Asimov edge cases |
+| [[Streeling-University]] | 10 academic departments with persona-appointed research leads |
 | [[Consumer-Integration]] | How ix, tars, and ga adopt Demerzel governance |
 
 ## Current Status
 
 - **Demerzel version:** 2.1.0
-- **Policies:** 17
+- **Policies:** 18
 - **Personas:** 14 archetypes
 - **Behavioral tests:** 22 test suites, 60+ test cases
 - **Conscience milestone:** Nascent (Phase 1 — awareness/logging)
