@@ -23,12 +23,12 @@ Named after [Streeling University on Trantor](https://en.wikipedia.org/wiki/Tran
 
 **Authority:**
 - Create and dissolve departments
-- Appoint and reassign department heads (from existing [[Personas]] pool)
+- Appoint and reassign department heads (from existing [Personas](Personas) pool)
 - Define curricula, research agendas, and learning paths
 - Commission cross-departmental research
 - Evaluate department effectiveness
 
-**Relationship to Demerzel:** Seldon creates departments and appoints heads. Demerzel approves any departmental output that has constitutional implications. Research findings become [[Tetravalent-Logic|tetravalent beliefs]] and may be promoted to governance artifacts via `/demerzel promote`.
+**Relationship to Demerzel:** Seldon creates departments and appoints heads. Demerzel approves any departmental output that has constitutional implications. Research findings become [tetravalent beliefs](Tetravalent-Logic) and may be promoted to governance artifacts via `/demerzel promote`.
 
 ## Principles
 
@@ -46,7 +46,7 @@ Department Research → Tetravalent Belief → Knowledge Package → /demerzel p
 
 ## Related Pages
 
-- [[Personas]] — department heads are drawn from the persona catalog
-- [[Policies]] — Streeling policy governs knowledge transfer
-- [[Governance-Experimentation]] — Futurology and Philosophy departments may propose experiments
-- [[Galactic-Protocol]] — research findings distributed via knowledge packages
+- [Personas](Personas) — department heads are drawn from the persona catalog
+- [Policies](Policies) — Streeling policy governs knowledge transfer
+- [Governance-Experimentation](Governance-Experimentation) — Futurology and Philosophy departments may propose experiments
+- [Galactic-Protocol](Galactic-Protocol) — research findings distributed via knowledge packages

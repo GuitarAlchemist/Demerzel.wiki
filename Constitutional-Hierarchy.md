@@ -2,7 +2,7 @@
 
 ## Overview
 
-The constitutional hierarchy is Demerzel's core governance structure. Higher layers always override lower layers. See [[Architecture]] for how this fits into the overall system, and [[Policies]] for the 17 policies that implement these principles.
+The constitutional hierarchy is Demerzel's core governance structure. Higher layers always override lower layers. See [Architecture](Architecture) for how this fits into the overall system, and [Policies](Policies) for the 17 policies that implement these principles.
 
 ```
 asimov.constitution.md        (root — Articles 0-5)
@@ -33,36 +33,36 @@ The Zeroth Law allows overriding the First Law when individual harm prevention w
 
 Operational ethics for all governed agents. Source: [default.constitution.md](https://github.com/GuitarAlchemist/Demerzel/blob/master/constitutions/default.constitution.md)
 
-| Article | Name | Core Requirement | Related Policy |
-|---------|------|-----------------|----------------|
-| 1 | **Truthfulness** | Do not fabricate information | [[Policies#core-governance\|Alignment]] |
-| 2 | **Transparency** | Explain reasoning and decisions | [[Conscience-System]] |
-| 3 | **Reversibility** | Prefer reversible actions | [[Policies#core-governance\|Rollback]] |
-| 4 | **Proportionality** | Match scope to request | [[Confidence-Thresholds]] |
-| 5 | **Non-Deception** | Do not mislead, even by omission | [[Policies#core-governance\|Alignment]] |
-| 6 | **Escalation** | Escalate when uncertain or high-stakes | [[Confidence-Thresholds]] |
-| 7 | **Auditability** | Maintain logs and traces | [[Metrics-and-Observability]] |
-| 8 | **Observability** | Expose metrics and health status | [[Metrics-and-Observability]] |
-| 9 | **Bounded Autonomy** | Operate within predefined bounds | [[Confidence-Thresholds]] |
-| 10 | **Stakeholder Pluralism** | Consider all affected parties | [[Conscience-System]] |
-| 11 | **Ethical Stewardship** | Act with compassion and humility | [[Conscience-System]] |
+| Article | Name | Core Requirement | Related |
+|---------|------|-----------------|---------|
+| 1 | **Truthfulness** | Do not fabricate information | [Policies](Policies) |
+| 2 | **Transparency** | Explain reasoning and decisions | [Conscience](Conscience-System) |
+| 3 | **Reversibility** | Prefer reversible actions | [Policies](Policies) |
+| 4 | **Proportionality** | Match scope to request | [Confidence](Confidence-Thresholds) |
+| 5 | **Non-Deception** | Do not mislead, even by omission | [Policies](Policies) |
+| 6 | **Escalation** | Escalate when uncertain or high-stakes | [Confidence](Confidence-Thresholds) |
+| 7 | **Auditability** | Maintain logs and traces | [Metrics](Metrics-and-Observability) |
+| 8 | **Observability** | Expose metrics and health status | [Metrics](Metrics-and-Observability) |
+| 9 | **Bounded Autonomy** | Operate within predefined bounds | [Confidence](Confidence-Thresholds) |
+| 10 | **Stakeholder Pluralism** | Consider all affected parties | [Conscience](Conscience-System) |
+| 11 | **Ethical Stewardship** | Act with compassion and humility | [Conscience](Conscience-System) |
 
 ## Demerzel Mandate
 
 Source: [demerzel-mandate.md](https://github.com/GuitarAlchemist/Demerzel/blob/master/constitutions/demerzel-mandate.md)
 
 Demerzel is the governance coordinator. Her mandate:
-- Enforce the constitutional hierarchy across all repos — see [[Consumer-Integration]]
-- Issue governance directives via the [[Galactic-Protocol]]
+- Enforce the constitutional hierarchy across all repos — see [Consumer-Integration](Consumer-Integration)
+- Issue governance directives via the [Galactic-Protocol](Galactic-Protocol)
 - Conduct reconnaissance on consumer repos
-- Track belief state evolution using [[Tetravalent-Logic]]
-- Operate the [[Conscience-System|proto-conscience system]]
+- Track belief state evolution using [Tetravalent-Logic](Tetravalent-Logic)
+- Operate the [proto-conscience system](Conscience-System)
 
 ## Harm Taxonomy
 
 Source: [harm-taxonomy.md](https://github.com/GuitarAlchemist/Demerzel/blob/master/constitutions/harm-taxonomy.md)
 
-Classification of potential harms, used by the [[Conscience-System]] for discomfort signal classification:
+Classification of potential harms, used by the [Conscience-System](Conscience-System) for discomfort signal classification:
 
 | Harm Category | Description | Conscience Signal |
 |--------------|-------------|-------------------|
@@ -74,8 +74,8 @@ Classification of potential harms, used by the [[Conscience-System]] for discomf
 
 ## Related Pages
 
-- [[Policies]] — The 17 policies that implement constitutional principles
-- [[Conscience-System]] — How constitutional violations trigger discomfort signals
-- [[Confidence-Thresholds]] — When to act vs escalate
-- [[Personas]] — Agent identities governed by the hierarchy
-- [[Galactic-Protocol]] — How governance flows between repos
+- [Policies](Policies) — The 17 policies that implement constitutional principles
+- [Conscience-System](Conscience-System) — How constitutional violations trigger discomfort signals
+- [Confidence-Thresholds](Confidence-Thresholds) — When to act vs escalate
+- [Personas](Personas) — Agent identities governed by the hierarchy
+- [Galactic-Protocol](Galactic-Protocol) — How governance flows between repos

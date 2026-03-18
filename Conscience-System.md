@@ -88,4 +88,4 @@ The conscience operates as a continuous cycle alongside every governance action:
 
 ## Metrics
 
-See [[Metrics-and-Observability]] for detailed conscience metrics including moral sensitivity, false positive rate, regret resolution velocity, and anticipation accuracy.
+See [Metrics-and-Observability](Metrics-and-Observability) for detailed conscience metrics including moral sensitivity, false positive rate, regret resolution velocity, and anticipation accuracy.

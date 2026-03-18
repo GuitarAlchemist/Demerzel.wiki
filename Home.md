@@ -8,18 +8,18 @@ Demerzel is a governance framework for AI agents, providing constitutions, perso
 
 | Topic | Description |
 |-------|-------------|
-| [[Architecture]] | System architecture, component relationships, and design philosophy |
-| [[Constitutional-Hierarchy]] | Asimov Laws, operational constitution, and governance cascade |
-| [[Policies]] | All 17 governance policies with rationale |
-| [[Conscience-System]] | Proto-conscience, discomfort signals, regret tracking, and moral growth |
-| [[Tetravalent-Logic]] | Four-valued logic (T/F/U/C) for uncertainty-aware reasoning |
-| [[Personas]] | 14 persona archetypes defining agent roles and voices |
-| [[Galactic-Protocol]] | Cross-repo communication contracts and message types |
-| [[Confidence-Thresholds]] | When to act, confirm, escalate, or stop |
-| [[Metrics-and-Observability]] | Governance health metrics, conscience trends, and dashboards |
-| [[Governance-Experimentation]] | Permitted governance styles, inviolable foundations, Asimov edge cases |
-| [[Streeling-University]] | 10 academic departments with persona-appointed research leads |
-| [[Consumer-Integration]] | How ix, tars, and ga adopt Demerzel governance |
+| [Architecture](Architecture) | System architecture, component relationships, and design philosophy |
+| [Constitutional-Hierarchy](Constitutional-Hierarchy) | Asimov Laws, operational constitution, and governance cascade |
+| [Policies](Policies) | All 17 governance policies with rationale |
+| [Conscience-System](Conscience-System) | Proto-conscience, discomfort signals, regret tracking, and moral growth |
+| [Tetravalent-Logic](Tetravalent-Logic) | Four-valued logic (T/F/U/C) for uncertainty-aware reasoning |
+| [Personas](Personas) | 14 persona archetypes defining agent roles and voices |
+| [Galactic-Protocol](Galactic-Protocol) | Cross-repo communication contracts and message types |
+| [Confidence-Thresholds](Confidence-Thresholds) | When to act, confirm, escalate, or stop |
+| [Metrics-and-Observability](Metrics-and-Observability) | Governance health metrics, conscience trends, and dashboards |
+| [Governance-Experimentation](Governance-Experimentation) | Permitted governance styles, inviolable foundations, Asimov edge cases |
+| [Streeling-University](Streeling-University) | 10 academic departments with persona-appointed research leads |
+| [Consumer-Integration](Consumer-Integration) | How ix, tars, and ga adopt Demerzel governance |
 
 ## Current Status
 

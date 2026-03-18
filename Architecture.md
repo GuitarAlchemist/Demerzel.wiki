@@ -57,7 +57,7 @@ Demerzel maintains persistent beliefs using tetravalent logic. State files are J
 
 ### Cross-Repo Governance
 
-Demerzel governs three consumer repos via the [[Galactic-Protocol]]:
+Demerzel governs three consumer repos via the [Galactic-Protocol](Galactic-Protocol):
 - **ix** (Rust) — ML/math library, hosts governance feedback pipelines and dashboard
 - **tars** (F#) — Cognitive reasoning, grammar-constrained governance generation
 - **ga** (.NET) — Guitar Alchemist chatbot, 7 governed agent personas

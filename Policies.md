@@ -52,7 +52,7 @@ Demerzel enforces 18 governance policies. Each policy includes version, constitu
 |--------|---------|---------|
 | **[Governance Experimentation](https://github.com/GuitarAlchemist/Demerzel/blob/master/policies/governance-experimentation-policy.yaml)** | 1.0.0 | Permitted governance styles, inviolable foundations, experiment protocol |
 
-See [[Governance-Experimentation]] for full details including Asimov edge case guards.
+See [Governance-Experimentation](Governance-Experimentation) for full details including Asimov edge case guards.
 
 ## Confidence Thresholds
 
