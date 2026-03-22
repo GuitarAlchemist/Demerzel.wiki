@@ -2,14 +2,14 @@
 
 ## Overview
 
-The constitutional hierarchy is Demerzel's core governance structure. Higher layers always override lower layers. See [Architecture](Architecture) for how this fits into the overall system, and [Policies](Policies) for the 17 policies that implement these principles.
+The constitutional hierarchy is Demerzel's core governance structure. Higher layers always override lower layers. See [Architecture](Architecture) for how this fits into the overall system, and [Policies](Policies) for the 30 policies that implement these principles.
 
 ```
 asimov.constitution.md        (root — Articles 0-5)
   ├── demerzel-mandate.md     (who enforces)
   └── default.constitution.md (Articles 1-11)
-       └── policies/*.yaml    (17 behavioral rules)
-            └── personas/*.persona.yaml (agent identities)
+       └── policies/*.yaml    (30 behavioral rules)
+            └── personas/*.persona.yaml (14 agent identities)
 ```
 
 ## Asimov Laws (Articles 0-5)
@@ -57,6 +57,7 @@ Demerzel is the governance coordinator. Her mandate:
 - Conduct reconnaissance on consumer repos
 - Track belief state evolution using [Tetravalent-Logic](Tetravalent-Logic)
 - Operate the [proto-conscience system](Conscience-System)
+- Coordinate the [Agent Team](Agent-Teams) across parallel governance work
 
 ## Harm Taxonomy
 
@@ -72,9 +73,15 @@ Classification of potential harms, used by the [Conscience-System](Conscience-Sy
 | **Governance integrity harm** | Weakening the governance framework itself | `harm_proximity_discomfort` |
 | **Ecosystem harm** | Damage to the broader system or community | `harm_proximity_discomfort` |
 
+## Legal Compliance Layer
+
+Design spec: [docs/superpowers/specs/2026-03-24-legal-compliance-layer-design.md](https://github.com/GuitarAlchemist/Demerzel/blob/master/docs/superpowers/specs/2026-03-24-legal-compliance-layer-design.md)
+
+A legal compliance layer sits between the Asimov constitution and operational policies, mapping constitutional articles to real-world regulatory frameworks (GDPR, CCPA, etc.). This enables governed agents to reason about jurisdictional obligations alongside ethical obligations.
+
 ## Related Pages
 
-- [Policies](Policies) — The 17 policies that implement constitutional principles
+- [Policies](Policies) — The 30 policies that implement constitutional principles
 - [Conscience-System](Conscience-System) — How constitutional violations trigger discomfort signals
 - [Confidence-Thresholds](Confidence-Thresholds) — When to act vs escalate
 - [Personas](Personas) — Agent identities governed by the hierarchy

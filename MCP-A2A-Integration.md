@@ -14,6 +14,47 @@ Full spec: [cross-repo-mcp-glue.md](https://github.com/GuitarAlchemist/Demerzel/
 | ix governance tools | Demerzel artifacts | In-process loading | Working |
 | ix_tars_bridge | TARS | MCP tool | Registered |
 | ix_ga_bridge | GA | MCP tool | Registered |
+| Discord Bot | Demerzel governance | Anthropic SDK + discord.js | Live |
+
+## A2A Agent Cards
+
+14 A2A Agent Cards generated from Demerzel personas — one per persona archetype. Each card follows the [agent-card.schema.json](https://github.com/GuitarAlchemist/Demerzel/blob/master/schemas/agent-card.schema.json) and enables peer-to-peer agent discovery and capability advertisement.
+
+Agent cards are in `examples/agent-cards/`:
+
+| Agent Card | Persona | Key Capabilities |
+|-----------|---------|-----------------|
+| `demerzel.agent-card.json` | Demerzel | Governance coordination, directive issuance, constitutional enforcement |
+| `seldon.agent-card.json` | Seldon | Research cycles, course production, knowledge transfer |
+| `skeptical-auditor.agent-card.json` | Skeptical Auditor | Quality gates, bias detection, claim verification |
+| `reflective-architect.agent-card.json` | Reflective Architect | Design specs, systems engineering, grammar design |
+| `system-integrator.agent-card.json` | System Integrator | Cross-repo wiring, deployment, MCP federation |
+| `kaizen-optimizer.agent-card.json` | Kaizen Optimizer | PDCA cycles, improvement proposals, waste elimination |
+| `convolution-agent.agent-card.json` | Convolution Agent | Mathematical analysis, signal processing, proofs |
+| `critical-theorist.agent-card.json` | Critical Theorist | Ethical analysis, ideology critique, value alignment |
+| `communal-steward.agent-card.json` | Communal Steward | Stakeholder management, community governance |
+| `rational-administrator.agent-card.json` | Rational Administrator | Process management, compliance, scheduling |
+| `recovery-agent.agent-card.json` | Recovery Agent | Failure diagnosis, rollback, resilience |
+| `validator-reflector.agent-card.json` | Validator Reflector | Self-assessment, behavioral validation |
+| `virtuous-leader.agent-card.json` | Virtuous Leader | Long-horizon planning, ethical leadership |
+| `default.agent-card.json` | Default | Baseline governed behavior |
+
+Conversion template: [persona-to-agent-card.md](https://github.com/GuitarAlchemist/Demerzel/blob/master/templates/persona-to-agent-card.md)
+
+## Galactic Protocol + Claude Code Teams Blend
+
+The Galactic Protocol now integrates with Claude Code agent teams (AGENTS.md). The same governance contracts that flow between repos also govern the team:
+
+```
+Demerzel Lead receives GitHub Issue
+  → triage by label → assign to teammate
+  → teammate runs IxQL pipeline
+  → teammate reports compliance
+  → Lead updates belief state
+  → Galactic Protocol directive if cross-repo action needed
+```
+
+See [Agent-Teams](Agent-Teams) for full AGENTS.md team spec.
 
 ## Key Gap: IxCaller → MCP
 
@@ -55,10 +96,12 @@ Demerzel conscience signal (weight >= 0.7)
 2. **Governance automation** — conscience → TARS generation → ix validation
 3. **Dashboard live data** — ix-dashboard queries TARS MCP for agent status
 4. **A2A protocols** — full bi-directional agent communication
+5. **Agent card registry** — all 14 cards registered in ix MCP tool catalog
 
 ## Related Pages
 
 - [Architecture](Architecture) — system design
 - [Galactic-Protocol](Galactic-Protocol) — message types and contracts
-- [Governance-Experimentation](Governance-Experimentation) — governance styles
+- [Agent-Teams](Agent-Teams) — Claude Code team coordination
+- [IxQL](IxQL) — pipeline language for orchestration
 - [Consumer-Integration](Consumer-Integration) — repo integration status
